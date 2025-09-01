@@ -1,0 +1,33 @@
+{
+  "summary_top_of_resume": "Accomplished software engineer with over 10 years of experience in developing web applications, including extensive work with C#, ASP.NET, and .NET Core. Proficient in building RESTful APIs and utilizing SQL Server for database management, including performance tuning and stored procedures. Demonstrated expertise in JavaScript, jQuery, and HTML5, with a strong focus on unit testing and technical documentation. Successfully managed the software development lifecycle across various projects, including the development of a business-critical REST API and an MVC application. Recognized for effective communication and collaboration with stakeholders to deliver high-quality software solutions.",
+  "skills_section": {
+    "required_skills_present": "C#, ASP.NET, .NET Core, SQL Server, JavaScript, jQuery, Web API, Entity Framework, HTML5, CSS3, Unit Testing, Technical Documentation, SDLC, Git",
+    "nice_to_have_skills_present": "Clear communication",
+    "adjacent_skills_present": "VB.NET, Oracle, Docker, React, Angular, PHP"
+  },
+  "missing_skills": "ASP.NET MVC 5, .NET Framework 4.8, .NET Core 6/7/8 RESTful APIs, dependency injection, middleware, minimal APIs, Oracle & DB2, Kendo UI, DCF project experience, Omnissa Horizon Client",
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      "ASP.NET": "",
+      ".NET Core": "",
+      "SQL Server": "",
+      "JavaScript": "~10 yrs",
+      "jQuery": "",
+      "Web API": "",
+      "Entity Framework": "",
+      "HTML5": "",
+      "CSS3": "",
+      "Unit Testing": "",
+      "Technical Documentation": "",
+      "SDLC": "",
+      "Git": ""
+    },
+    "notable_examples": {
+      "C#": "Developed business-critical REST API using C#/.NET.",
+      "ASP.NET": "Developed an MVC web application using ASP.NET Core.",
+      "SQL Server": "Optimized SQL data warehouse for high-volume retail order systems.",
+      "JavaScript": "Worked on several projects with JavaScript frameworks including React and Angular."
+    }
+  }
+}

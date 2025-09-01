@@ -1,0 +1,23 @@
+{
+  "header": {
+    "first_line_role": "Software Developer",
+    "middle_line_company_location": "Diamond Resorts | ",
+    "last_line_dates": "6/2022 - Present"
+  },
+  "description": "As a Software Developer, I design and maintain applications using ASP.NET and C#. I leverage Web API to enhance functionality and integrate with Oracle and SQL databases, ensuring robust data management and service delivery.",
+  "bullets": [
+    "Developed and maintained applications using ASP.NET and C# to manage Hilton managed properties.",
+    "Implemented Web API for seamless integration with Oracle and SQL databases.",
+    "Utilized JsRender for dynamic content rendering in web applications."
+  ],
+  "skills_csv": "ASP.NET,C#,Web API,Oracle,SQL",
+  "change_log": {
+    "removed_bullets": [
+      "●	JsRender",
+      "●	Web Services",
+      "●	Angular",
+      "●	Knockout"
+    ],
+    "rewritten_bullets": []
+  }
+}

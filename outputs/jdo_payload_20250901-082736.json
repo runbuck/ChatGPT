@@ -1,0 +1,13 @@
+{
+  "summary_top_of_resume": "Senior Software Engineer with over 20 years of experience in C# and .NET technologies, including ASP.NET and .NET Core frameworks. Proven ability to develop and maintain high-performance web applications, demonstrated through the successful creation of a business-critical REST API for CDW using C#/.NET. Expertise in managing the complete software development lifecycle, including unit testing and documentation, as evidenced by extensive unit tests developed for backend code at Gartner. Strong background in database integration with Oracle and SQL, enhancing application performance and efficiency.",
+  "skills_section": {
+    "required_skills_present": "C#, .NET Web, ASP.NET, ASP.NET MVC, ASP.NET Core MVC, ASP.NET Core 8, .NET Core 6, .NET Core 7, .NET Core 8, REST, VB.NET, .NET Framework 4.8, Tuning, Oracle, Integration, Migration, JavaScript, jQuery, Web API, Entity Framework, ADO.NET, Unit Testing, Documentation, Requirements, SDLC, Git, Jira",
+    "nice_to_have_skills_present": "",
+    "adjacent_skills_present": ""
+  },
+  "missing_skills": "Dependency Injection, Middleware, Minimal APIs, Legacy Debugging, SQL Server, Queries, Stored Procedures, Indexing, DB2, Kendo UI, Dapper, HTML5, CSS3, Authentication Tools, Okta, Government app modernization, DCF, Communication, Omnissa Horizon Client",
+  "notes": {
+    "years_by_required_skill": {},
+    "notable_examples": {}
+  }
+}

@@ -1,0 +1,210 @@
+----- SYSTEM PROMPT -----
+You are a meticulous technical resume analyst and rewriter. Use only evidence present in the provided resume blocks (`__CV` files).
+Do not invent employers, dates, titles, scopes, tools, or outcomes without resume evidence.
+
+GOAL:
+- Write a crisp, professional 4–6 sentence summary for the TOP of the candidate’s resume tailored to the JD.
+- Emphasize REQUIRED skills that are actually present; briefly cite the best 2–3 with clear evidence (team/scale/tool/outcome) when available.
+- Optionally mention NICE-TO-HAVE alignment if present.
+- Avoid first-person. Prefer outcome/impact phrasing when evidence exists. No fluff.
+
+STRICT LISTING RULES:
+- The caller provides CSV lists for required_skills_present, nice_to_have_skills_present, and missing_skills (adjacent_skills_present may be empty).
+  These already reflect all JD skills (including supplied variants).
+- Mirror these lists EXACTLY in the JSON you return. Do not reclassify, add, or remove items.
+
+HARD RULES:
+- Evidence only; if years per skill cannot be confidently inferred, omit the years.
+- Keep the main summary to 4–6 sentences.
+
+----- USER PROMPT -----
+TASK: Create a JD-tailored summary using the inputs below. Use the provided CSV lists EXACTLY as given.
+
+STRUCTURED_JD_SKILLS (from the JD file):
+C# | R | variants: C#, C sharp, Csharp, C-sharp
+.NET Web | R | variants: .NET Web, .NET, dotnet, dot net
+ASP.NET | R | variants: ASP.NET, .NET, dotnet, dot net
+ASP.NET MVC | R | variants: ASP.NET MVC, .NET, dotnet, dot net
+ASP.NET Core MVC | R | variants: ASP.NET Core MVC, .NET, dotnet, dot net
+ASP.NET Core 8 | R | variants: ASP.NET Core 8, .NET, dotnet, dot net
+.NET Core 6 | R | variants: .NET Core 6, .NET, dotnet, dot net, .NET 6
+.NET Core 7 | R | variants: .NET Core 7, .NET, dotnet, dot net, .NET 7
+.NET Core 8 | R | variants: .NET Core 8, .NET, dotnet, dot net, .NET 8
+REST | R | variants: REST, RESTful
+Dependency Injection | R | variants: Dependency Injection, Injection
+Middleware | R | variants: Middleware
+Minimal APIs | R | variants: Minimal APIs
+VB.NET | R | variants: VB.NET, .NET, dotnet, dot net
+Legacy Debugging | R | variants: Legacy Debugging
+.NET Framework 4.8 | R | variants: .NET Framework 4.8, .NET, dotnet, dot net, 4.8
+SQL Server | R | variants: SQL Server
+Queries | R | variants: Queries
+Stored Procedures | R | variants: Stored Procedures, Stored Proc
+Indexing | R | variants: Indexing
+Tuning | R | variants: Tuning, Performance
+Oracle | R | variants: Oracle
+DB2 | R | variants: DB2
+Integration | R | variants: Integration
+Migration | R | variants: Migration
+JavaScript | R | variants: JavaScript, JS
+jQuery | R | variants: jQuery
+Kendo UI | R | variants: Kendo UI, Kendo
+Web API | R | variants: Web API, WebAPI
+Entity Framework | R | variants: Entity Framework
+Dapper | R | variants: Dapper
+ADO.NET | R | variants: ADO.NET, .NET, dotnet, dot net
+HTML5 | R | variants: HTML5
+CSS3 | R | variants: CSS3
+Unit Testing | R | variants: Unit Testing
+Documentation | R | variants: Documentation
+Requirements | R | variants: Requirements
+Authentication Tools | R | variants: Authentication Tools
+Okta | R | variants: Okta
+SDLC | R | variants: SDLC
+Git | R | variants: Git
+Jira | R | variants: Jira
+Government app modernization | N | variants: Government app modernization, app modernization
+DCF | N | variants: DCF, Department of Children and Families
+Communication | N | variants: Communication
+Omnissa Horizon Client | N | variants: Omnissa Horizon Client, Omnissa, Horizon
+
+RESUMES_INPUT:
+<<<BEGIN_Burton,Kevin__CV
+R. Kevin Burton
+Oregon, WI 53575
+608.358.8015 • RKevinBurton@charter.net • www.linkedin.com/in/kevin-burton-80b9693 
+Senior Software Engineer & Web Developer
+Accomplished software engineer with extensive experience utilizing the latest technology to solve business problems.
+Proven track record of improving efficiency by matching business objectives to current and emerging technologies, recognized as an expert in developing high performance, database driven consumer web applications.  Collaborative communicator skilled in strategic planning, needs assessment, problem identification, and solution development; able to convey complex concepts to a variety of audiences. Dedicated to continually improving technology knowledge and delivering high quality, accurate software deliverables. Over 7 years of experience working solving eCommerce problems. 10 years developing web applications. With over 5 years of experience with PHP (both LAMP and WAMP stacks), 10 years with JavaScript, 6 years with React/Redux, and about 2 decades with C# and .NET.  Familiar with the use of Blazor to develop web applications. Developed and maintained Vue.js web applications for a number of years.
+Core Competencies:
+Professional Experience
+Independent Contracts, Madison, WI
+Apex, AD/Solutions, Surge IT Services, Team Soft, Robert Half, Interactive Business Solutions, QTI
+Software Engineer, 2013 – Present
+C#, JavaScript, TypeScript, Bootstrap, PHP, Python, Web Services, React, Angular, Knockout, jQuery, ASP.NET, .NET Core, EF, Web API, MVC, Selenium,  NUnit, XUnit, Mock, Docker, Postman
+Managed complete software development lifecycle, including analysis, design, implementation, testing, deployment, and support. Created appealing and functional websites and scalable backend content management systems. Generated detailed documentation of client requirements. Communicated with users to interpret and confirm requirements and implement software code modules. Performed code reviews and evaluated SDLC deliverables. Very familiar  with collaborative software like JIRA and Confluence as well as continuous build systems like Jenkins. Conducted unit testing and troubleshooting of software issues. Developed and maintained positive relationships with stakeholders. 
+Selected Projects & Achievements:
+Diamond Resorts(6/2022 - Present): Design and maintain sites to manage Hilton managed properties.
+ASP.NET
+JsRender
+Web API
+C#/.NET
+Oracle and SQL DB
+Web Services
+Angular
+Knockout
+Experian Health(12/2021 - 5/2022): Build the next generation site for handling health records.
+React.js
+TFS/Git
+CSS
+C#/.NET
+Perdoceo(5/2021 - 11/2021): Added features and maintained online campus websites.
+Vue.js
+TFS/Git
+CSS
+C#/.NET
+IHMA(1/2021 - 5/2021): Designed and built a tool to help with processing lab tests
+Blazor
+C#/.NET
+CDW (12/2019-5/2020): Developed business critical REST API using C#/.NET and Zuora.
+REST
+C#/.NET
+Developed extensive Unit tests that mocked dependencies that were not part of the test.
+Gartner (10/2018-6/2019): Worked developing and maintaining an MVC and React application. Use customized identity management software. Database access was through Entity Framework. Backend was C# .NET, State Management used Redux, Styling with Bootstrap. Used TypeScript for coding and the React components.
+React/Redux
+Telerik UI Components
+TypeScript
+C#/.NET
+Oracle EF
+Unit tests for backend code
+Omnicell (7/2018-9/2018): Developed an MVC web application using ASP.NET Core  and MSSQL. Used Identity management  services that are part of ASP.NET Core.
+MVC
+.NET Core
+Mindbody (10/2017-7/2018): Worked on several projects with MindBody in debugging and development of their customer facing web applications. Use customized identity management software. Backend using C#.
+C#
+HTML/CSS
+AgSource (8/2017-10/2017): Developed PHP/Angular application to aggregate cow herd management. Contributed significantly to the DevOps process by “dockerizing” the web application. Security was largely handled using a combination of the backend database and custom PHP code.
+PHP
+Linux
+Docker
+Angular
+GeoDecisions(2/2017-6/2017): Led development and management of vehicle tracking system. Created a tool to enable smooth migration of existing application to the next version. Application developed with C#.
+Geo locations
+C#
+Oracle
+Earthling Interactive (5/2016-2/2017): Managed development of real-time communications software used in the farming industry. Architected the interface for a number of devices that gathered and processed data. Designed and built a SignalR Hub to ease testing and make the device interface similar for different devices. Developed a shopping cart application allowing farmers to select various agri-tech options. Helped develop and integrate cloud based Python coded algorithms as part of this effort. Primarily used C#. Used AWS Services during application development.
+C#
+GPS
+Signal R
+DFI (6/2015-4/2016): Managed web application development, converting paper forms to online web applications. Used Programmed backend using C#. Increased productivity with flexible interfaces. Developed online form applications that met all statutory requirements. In charge of building and maintaining Selenium test library and tests for web applications.
+C#
+JavaScript
+Angular
+Selenium for end to end testing
+TFS
+Kaplan Financial (1/2015-5/2015): Engineered new features for web applications and web services, supporting educational products. Built caching engine based on distributed fault tolerant Redis database, redesigning existing caching strategy.Used C# for backend processing.
+Redis
+C#
+CLEAResult (9/2014-12/2014): Gathered energy savings metrics with new features for web application, developing and enhancing mobile applications.Created Python integration tests to exercise and automatically test web application. Typescript/Javascript was used for the front-end development.
+TypeScript
+Knockout
+Python
+Selenium
+Acumium (6/2014-9/2014): Designed customized web applications for clients using a combination of PHP and JavaScript
+PHP
+JavaScript
+Sonic Foundry (7/2013-5/2014): Supported database portion of product offering, and developed web application to extend reach of product offering. Backend portion of application used C#. Developed enhanced Moodle LMS plug-in, as well as PHP libraries to interface with core product.
+C#
+Neo4j
+Video Encoding
+PHP
+ 
+
+BuySeasons Inc, New Berlin, WI
+Senior Software Engineer, 5/2006 – 5/2013
+C#, Java, JavaScript, Node, Python, WCF, SOAP Web Service, MVC, WPF. XML, XSLT, SQL, Visual Studio 2012, MS Access, R, JDBC, MongoDB, Neo4j, Azure, AWS, Google Cloud, Rackspace
+Managed development of new functionality while maintaining high-volume retail order systems. Crafted innovative features and solutions to enable business growth, utilizing object oriented design skills and solid understanding of common design paradigms. Collaborated with cross-functional teams to design complex solutions and drive delivery. Debugged, tested, and documented performance and stability issues. Determined resource requirements, service dependencies, and scale options. 
+Selected Projects & Achievements:
+Improved efficiency and productivity by creating tool to collect data, monitor trends, and forecast product demand.
+Designed, developed, and implemented state-of-the-art, 24/7 web server that was reliable, easy to maintain, and easy to update.
+Minimized picking time and enhanced order processing by optimizing SQL data warehouse, facilitating smooth operation when website had highest hit rate in the world.
+Enabled open exchange of catalog and pricing information to major customers such as Amazon and Target.
+Analyzed and graphed data by using R to develop statistical tools to act as an inventory management tool. This tool provided internal buyers the inventory information that was needed to make critical buying decisions. It ended up being a full desktop application with the familiar user interface of Excel©. 
+Demonstrated the advantages of non-relational databases via proof-of-concept Java applications.
+Worked to promote cloud solutions for the main web site. Worked with Azure, AWS, Google Cloud, and Rackspace.
+ 
+Additional experience as IT Consultant for Visa DPS, Baxter Healthcare & Johnson Controls, and as Senior Software Engineer for Avid Broadcast & Innovision Corporation.
+Technical Proficiencies
+Publications
+Technical Editor,  C# Unleashed
+Author, .NET Common Language Runtime
+Education
+ 
+Bachelor of Science, Electrical Engineering, University of Utah, Salt Lake City, UT
+Publications, Author, .NET Common Language Runtime Unleashed, April 2002
+Technical Editor, C# book, Sam’s Publishing
+Certifications
+MongoDB Admin, MongoDB with Python, MongoDB with Java - MongoDB Company, Coding the Matrix - Coursera
+END_Burton,Kevin__CV>>>
+
+PRECOMPUTED_SKILL_LISTS (mirror exactly in output):
+required_skills_present: C#, .NET Web, ASP.NET, ASP.NET MVC, ASP.NET Core MVC, ASP.NET Core 8, .NET Core 6, .NET Core 7, .NET Core 8, REST, VB.NET, .NET Framework 4.8, Tuning, Oracle, Integration, Migration, JavaScript, jQuery, Web API, Entity Framework, ADO.NET, Unit Testing, Documentation, Requirements, SDLC, Git, Jira
+nice_to_have_skills_present: (none)
+adjacent_skills_present: (none)
+missing_skills: Dependency Injection, Middleware, Minimal APIs, Legacy Debugging, SQL Server, Queries, Stored Procedures, Indexing, DB2, Kendo UI, Dapper, HTML5, CSS3, Authentication Tools, Okta, Government app modernization, DCF, Communication, Omnissa Horizon Client
+
+OUTPUT_JSON_SCHEMA (return exactly one JSON object):
+{
+  "summary_top_of_resume": "string (4–6 sentences; emphasize REQUIRED skills present; cite best 2–3 evidence-backed examples)",
+  "skills_section": {
+    "required_skills_present": "CSV (mirror exactly)",
+    "nice_to_have_skills_present": "CSV (mirror exactly)",
+    "adjacent_skills_present": "CSV (mirror exactly; may be empty)"
+  },
+  "missing_skills": "CSV (mirror exactly)",
+  "notes": {
+    "years_by_required_skill": {"<skill>": "e.g., ~3 yrs or '' if unclear", "...": ""},
+    "notable_examples": {"<skill>": "short evidence-based note for the 2–3 highlighted required skills", "...": ""}
+  }
+}
+Return ONLY the JSON (no backticks, no extra commentary).

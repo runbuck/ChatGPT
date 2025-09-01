@@ -1,0 +1,25 @@
+{
+  "summary_top_of_resume": "Senior Software Engineer with over 10 years of experience in developing web applications and over 7 years focused on eCommerce solutions. Proficient in C# and .NET with approximately 20 years of experience, complemented by 10 years in JavaScript and 6 years in React/Redux. Demonstrated success in managing the complete software development lifecycle and delivering high-performance, database-driven applications, including a business-critical REST API for CDW and a next-generation health records site for Experian Health. Familiar with cloud solutions, having worked with Azure, AWS, and Google Cloud, and experienced in using Docker for application deployment. Recognized for improving efficiency and productivity through innovative software solutions.",
+  "skills_section": {
+    "required_skills_present": "C#, .NET, JavaScript, React, PHP, Docker",
+    "nice_to_have_skills_present": "Azure, AWS, Google Cloud",
+    "adjacent_skills_present": "TypeScript, Python, SQL, MVC, Web Services"
+  },
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      ".NET": "~20 yrs",
+      "JavaScript": "~10 yrs",
+      "React": "~6 yrs",
+      "PHP": "~5 yrs",
+      "Docker": ""
+    },
+    "notable_examples": {
+      "C#": "Developed a business-critical REST API for CDW.",
+      ".NET": "Managed development of high-volume retail order systems.",
+      "JavaScript": "Worked on several projects with MindBody in debugging and development.",
+      "React": "Built the next generation site for handling health records at Experian Health.",
+      "PHP": "Developed PHP/Angular application for AgSource."
+    }
+  }
+}

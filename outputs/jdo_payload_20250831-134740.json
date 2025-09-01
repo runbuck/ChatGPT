@@ -1,0 +1,35 @@
+{
+  "summary_top_of_resume": "Accomplished software engineer with over 10 years of experience in developing web applications, including extensive expertise in C#, ASP.NET (MVC and Core), and .NET Core for building RESTful APIs. Proficient in SQL Server and Oracle, with a strong background in creating and optimizing queries and stored procedures. Demonstrated ability to implement unit testing and technical documentation throughout the software development lifecycle. Proven track record of collaborating with cross-functional teams to deliver high-quality software solutions, including significant projects involving health records and eCommerce applications. Familiarity with government application modernization initiatives enhances alignment with DCF objectives.",
+  "skills_section": {
+    "required_skills_present": "C#, ASP.NET, .NET Core, SQL Server, Oracle, JavaScript, jQuery, Web API, Entity Framework, HTML5, CSS3, Unit Testing, Technical Documentation, SDLC, Git",
+    "nice_to_have_skills_present": "Clear communication",
+    "adjacent_skills_present": "VB.NET, Dapper, ADO.NET"
+  },
+  "missing_skills": "MVC 5, dependency injection, middleware, minimal APIs, DB2, Okta/Auth Tools, Jira, Government app modernization, DCF project experience, Omnissa Horizon Client",
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      "ASP.NET": "~10 yrs",
+      ".NET Core": "unclear",
+      "SQL Server": "unclear",
+      "Oracle": "unclear",
+      "JavaScript": "~10 yrs",
+      "jQuery": "unclear",
+      "Web API": "unclear",
+      "Entity Framework": "unclear",
+      "HTML5": "unclear",
+      "CSS3": "unclear",
+      "Unit Testing": "unclear",
+      "Technical Documentation": "unclear",
+      "SDLC": "unclear",
+      "Git": "unclear"
+    },
+    "notable_examples": {
+      "C#": "Developed business critical REST API using C#/.NET.",
+      "ASP.NET": "Developed an MVC web application using ASP.NET Core.",
+      "SQL Server": "Optimized SQL data warehouse for high-volume retail order systems.",
+      "JavaScript": "Built next generation site for handling health records using React.js.",
+      "Unit Testing": "Developed extensive Unit tests that mocked dependencies."
+    }
+  }
+}

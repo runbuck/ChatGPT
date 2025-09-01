@@ -1,0 +1,30 @@
+{
+  "summary_top_of_resume": "Experienced Senior Software Engineer with over 20 years of expertise in C# and .NET technologies, including ASP.NET and .NET Core frameworks. Proven ability to develop and maintain high-performance web applications, exemplified by the creation of a business-critical REST API using C#/.NET for CDW. Demonstrated proficiency in SQL and Oracle database management, with a focus on tuning and integration to enhance application performance. Skilled in the full software development lifecycle (SDLC), utilizing tools like Git and Jira for effective project management.",
+  "skills_section": {
+    "required_skills_present": "C#, .NET Web, ASP.NET, ASP.NET MVC, ASP.NET Core MVC, ASP.NET Core 8, .NET Core 6, .NET Core 7, .NET Core 8, REST, VB.NET, .NET Framework 4.8, Tuning, Oracle, Integration, Migration, JavaScript, jQuery, Web API, Entity Framework, ADO.NET, Unit Testing, Documentation, Requirements, SDLC, Git, Jira",
+    "nice_to_have_skills_present": "",
+    "adjacent_skills_present": ""
+  },
+  "missing_skills": "Dependency Injection, Middleware, Minimal APIs, Legacy Debugging, SQL Server, Queries, Stored Procedures, Indexing, DB2, Kendo UI, Dapper, HTML5, CSS3, Authentication Tools, Okta, Government app modernization, DCF, Communication, Omnissa Horizon Client",
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      ".NET Web": "~20 yrs",
+      "ASP.NET": "~10 yrs",
+      ".NET Core": "~6 yrs",
+      "REST": "~6 yrs",
+      "SQL": "~10 yrs",
+      "Oracle": "~6 yrs",
+      "JavaScript": "~10 yrs",
+      "Unit Testing": "~6 yrs",
+      "SDLC": "~10 yrs",
+      "Git": "~6 yrs",
+      "Jira": "~6 yrs"
+    },
+    "notable_examples": {
+      "C#": "Developed a business-critical REST API using C#/.NET for CDW.",
+      ".NET Core": "Developed an MVC web application using ASP.NET Core for Omnicell.",
+      "SQL": "Optimized SQL data warehouse to enhance order processing efficiency."
+    }
+  }
+}

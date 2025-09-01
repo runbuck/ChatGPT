@@ -1,0 +1,44 @@
+{
+  "summary_top_of_resume": "Senior Software Engineer with extensive experience in C# and .NET technologies, including ASP.NET and .NET Core, demonstrated through the development of high-performance web applications and REST APIs. Proven ability to manage the complete software development lifecycle, as evidenced by successful projects such as a business-critical REST API for CDW and a health records site for Experian Health. Skilled in database integration with Oracle and SQL, and adept at unit testing and documentation to ensure high-quality deliverables. Committed to aligning technology solutions with business objectives, enhancing efficiency and productivity across various projects.",
+  "skills_section": {
+    "required_skills_present": "C#, .NET Web, ASP.NET, ASP.NET MVC, ASP.NET Core MVC, ASP.NET Core 8, .NET Core 6, .NET Core 7, .NET Core 8, REST, VB.NET, .NET Framework 4.8, Tuning, Oracle, Integration, Migration, JavaScript, jQuery, Web API, Entity Framework, ADO.NET, Unit Testing, Documentation, Requirements, SDLC, Git, Jira",
+    "nice_to_have_skills_present": "",
+    "adjacent_skills_present": ""
+  },
+  "missing_skills": "Dependency Injection, Middleware, Minimal APIs, Legacy Debugging, SQL Server, Queries, Stored Procedures, Indexing, DB2, Kendo UI, Dapper, HTML5, CSS3, Authentication Tools, Okta, Government app modernization, DCF, Communication, Omnissa Horizon Client",
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      ".NET Web": "",
+      "ASP.NET": "",
+      "ASP.NET MVC": "",
+      "ASP.NET Core MVC": "",
+      ".NET Core 6": "",
+      ".NET Core 7": "",
+      ".NET Core 8": "",
+      "REST": "",
+      "VB.NET": "",
+      ".NET Framework 4.8": "",
+      "Tuning": "",
+      "Oracle": "",
+      "Integration": "",
+      "Migration": "",
+      "JavaScript": "~10 yrs",
+      "jQuery": "",
+      "Web API": "",
+      "Entity Framework": "",
+      "ADO.NET": "",
+      "Unit Testing": "",
+      "Documentation": "",
+      "Requirements": "",
+      "SDLC": "",
+      "Git": "",
+      "Jira": ""
+    },
+    "notable_examples": {
+      "C#": "Developed a business-critical REST API using C#/.NET for CDW.",
+      "ASP.NET": "Built the next generation site for handling health records at Experian Health.",
+      "JavaScript": "Utilized JavaScript extensively in various projects, including React and Angular applications."
+    }
+  }
+}

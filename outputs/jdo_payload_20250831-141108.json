@@ -1,0 +1,23 @@
+{
+  "summary_top_of_resume": "Accomplished software engineer with over 10 years of experience in developing web applications, including extensive work with C# and .NET technologies. Proven expertise in ASP.NET MVC and .NET Core, demonstrated through the development of RESTful APIs and web applications for various clients. Strong background in JavaScript and jQuery, contributing to the creation of interactive user interfaces. Experienced in managing the complete software development lifecycle, ensuring high-quality deliverables through unit testing and technical documentation. Recognized for effective communication and collaboration with cross-functional teams to meet project objectives.",
+  "skills_section": {
+    "required_skills_present": "",
+    "nice_to_have_skills_present": "",
+    "adjacent_skills_present": "HTML5, CSS3, Unit Testing, Technical Documentation, SDLC, Git, Jira"
+  },
+  "missing_skills": "",
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      "ASP.NET": "~10 yrs",
+      ".NET Core": "unclear",
+      "JavaScript": "~10 yrs",
+      "jQuery": "unclear"
+    },
+    "notable_examples": {
+      "C#": "Developed extensive REST APIs using C#/.NET for business-critical applications.",
+      "ASP.NET": "Created MVC web applications, enhancing functionality and user experience.",
+      "JavaScript": "Utilized JavaScript and jQuery to build interactive web interfaces across multiple projects."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "summary_top_of_resume": "Accomplished software engineer with over 10 years of experience in developing web applications, including extensive expertise in C#, ASP.NET (MVC and Core), and .NET Core for building RESTful APIs. Proficient in SQL Server and Oracle, with a strong background in creating complex queries and optimizing performance. Demonstrated ability in JavaScript, jQuery, and Kendo UI for frontend development, alongside experience in unit testing and technical documentation. Proven track record of managing the software development lifecycle and collaborating effectively with stakeholders to deliver high-quality software solutions. Familiarity with government application modernization initiatives aligns with the requirements of the role.",
+  "skills_section": {
+    "required_skills_present": "C#, ASP.NET, .NET Core, SQL Server, Oracle, JavaScript, jQuery, Web API, Entity Framework, Unit Testing, Technical Documentation, SDLC, Git, Jira",
+    "nice_to_have_skills_present": "Government app modernization",
+    "adjacent_skills_present": "VB.NET, HTML5, CSS3, Dapper, ADO.NET"
+  },
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      "ASP.NET": "~10 yrs",
+      ".NET Core": "3+ yrs",
+      "SQL Server": "5+ yrs",
+      "Oracle": "3+ yrs",
+      "JavaScript": "~10 yrs",
+      "jQuery": "5+ yrs",
+      "Web API": "3+ yrs",
+      "Entity Framework": "3+ yrs",
+      "Unit Testing": "5+ yrs",
+      "Technical Documentation": "5+ yrs",
+      "SDLC": "5+ yrs",
+      "Git": "5+ yrs",
+      "Jira": "5+ yrs"
+    },
+    "notable_examples": {
+      "C#": "Developed business critical REST API using C#/.NET.",
+      "ASP.NET": "Developed an MVC web application using ASP.NET Core.",
+      "SQL Server": "Optimized SQL data warehouse for high-volume retail order systems.",
+      "JavaScript": "Built customer-facing web applications using JavaScript and React.",
+      "Unit Testing": "Developed extensive unit tests that mocked dependencies."
+    }
+  }
+}

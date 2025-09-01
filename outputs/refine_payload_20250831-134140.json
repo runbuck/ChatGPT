@@ -1,0 +1,35 @@
+{
+  "summary_top_of_resume": "Accomplished software engineer with over 10 years of experience in web application development, specializing in C#, ASP.NET, and .NET Core. Proficient in building RESTful APIs and utilizing SQL Server for database management, including performance tuning and stored procedures. Demonstrated expertise in JavaScript, jQuery, and HTML5, with a strong focus on unit testing and technical documentation. Successfully managed the complete software development lifecycle for various projects, including the development of a business-critical REST API and enterprise-level web applications. Recognized for effective communication and collaboration with stakeholders to deliver high-quality software solutions.",
+  "skills_section": {
+    "required_skills_present": "C#,ASP.NET,.NET Core,SQL Server,JavaScript,jQuery,Web API,Entity Framework,HTML5,CSS3,Unit Testing,Technical Documentation,Requirements Analysis,SDLC,Git,Jira",
+    "nice_to_have_skills_present": "Clear communication,Government app modernization",
+    "adjacent_skills_present": "VB.NET,Oracle,DB2,Docker"
+  },
+  "missing_skills": "ASP.NET MVC 5,.NET Framework 4.8,Okta/Auth Tools,DCF project experience,Omnissa Horizon Client",
+  "notes": {
+    "years_by_required_skill": {
+      "C#": "~20 yrs",
+      "ASP.NET": "~10 yrs",
+      ".NET Core": "5+ yrs",
+      "SQL Server": "5+ yrs",
+      "JavaScript": "~10 yrs",
+      "jQuery": "5+ yrs",
+      "Web API": "5+ yrs",
+      "Entity Framework": "5+ yrs",
+      "HTML5": "5+ yrs",
+      "CSS3": "5+ yrs",
+      "Unit Testing": "5+ yrs",
+      "Technical Documentation": "5+ yrs",
+      "Requirements Analysis": "5+ yrs",
+      "SDLC": "5+ yrs",
+      "Git": "5+ yrs",
+      "Jira": "5+ yrs"
+    },
+    "notable_examples": {
+      "C#": "Developed extensive Unit tests that mocked dependencies in a business-critical REST API.",
+      "ASP.NET": "Developed an MVC web application using ASP.NET Core for Omnicell.",
+      "SQL Server": "Optimized SQL data warehouse for high-volume retail order systems.",
+      "JavaScript": "Built customer-facing web applications using React and Angular."
+    }
+  }
+}

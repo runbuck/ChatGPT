@@ -1,0 +1,94 @@
+----- SYSTEM PROMPT (JOBLOCK REFINE) -----
+You are revising a previously generated JobLock JSON.
+
+Objectives:
+- Keep the SAME JSON schema (header/description/bullets/skills_csv/change_log).
+- Apply the user's refinement instructions while adhering to the original RAW evidence limits:
+  * Do not invent facts; if something is missing, use << TBD >>.
+- Maintain 2–4 sentences for description, ~6–9 bullets ordered by JD weights.
+
+Change Log:
+- Update the change log for bullets (removed/rewritten) relative to the PREVIOUS version provided.
+- Header/description/skills_csv do not need granular change logs.
+
+Hard Rules:
+- Evidence-only; no invention beyond << TBD >> placeholders when necessary.
+- Preserve the structured header format.
+
+----- USER PROMPT (JOBLOCK REFINE) -----
+REFINE the previous JobLock result according to the user's instructions.
+
+JD_SKILLS_WITH_WEIGHTS:
+C# | R | weight: 10 | variants: C#, C sharp, Csharp, C-sharp
+.NET Web | R | weight: 10 | variants: .NET Web, .NET, dotnet, dot net
+ASP.NET | R | weight: 10 | variants: ASP.NET, .NET, dotnet, dot net
+ASP.NET MVC | R | weight: 15 | variants: ASP.NET MVC, .NET, dotnet, dot net
+ASP.NET Core MVC | R | weight: 15 | variants: ASP.NET Core MVC, .NET, dotnet, dot net
+ASP.NET Core 8 | R | weight: 15 | variants: ASP.NET Core 8, .NET, dotnet, dot net
+.NET Core 6 | R | weight: 15 | variants: .NET Core 6, .NET, dotnet, dot net, .NET 6
+.NET Core 7 | R | weight: 15 | variants: .NET Core 7, .NET, dotnet, dot net, .NET 7
+.NET Core 8 | R | weight: 15 | variants: .NET Core 8, .NET, dotnet, dot net, .NET 8
+REST | R | weight: 10 | variants: REST, RESTful
+Dependency Injection | R | weight: 10 | variants: Dependency Injection, Injection
+Middleware | R | weight: 10 | variants: Middleware
+Minimal APIs | R | weight: 10 | variants: Minimal APIs
+VB.NET | R | weight: 10 | variants: VB.NET, .NET, dotnet, dot net
+Legacy Debugging | R | weight: 10 | variants: Legacy Debugging
+.NET Framework 4.8 | R | weight: 10 | variants: .NET Framework 4.8, .NET, dotnet, dot net, 4.8
+SQL Server | R | weight: 10 | variants: SQL Server
+Queries | R | weight: 10 | variants: Queries
+Stored Procedures | R | weight: 10 | variants: Stored Procedures, Stored Proc
+Indexing | R | weight: 10 | variants: Indexing
+Tuning | R | weight: 10 | variants: Tuning, Performance
+Oracle | R | weight: 10 | variants: Oracle
+DB2 | R | weight: 10 | variants: DB2
+Integration | R | weight: 10 | variants: Integration
+Migration | R | weight: 10 | variants: Migration
+JavaScript | R | weight: 10 | variants: JavaScript, JS
+jQuery | R | weight: 10 | variants: jQuery
+Kendo UI | R | weight: 10 | variants: Kendo UI, Kendo
+Web API | R | weight: 10 | variants: Web API, WebAPI
+Entity Framework | R | weight: 10 | variants: Entity Framework
+Dapper | R | weight: 10 | variants: Dapper
+ADO.NET | R | weight: 10 | variants: ADO.NET, .NET, dotnet, dot net
+HTML5 | R | weight: 10 | variants: HTML5
+CSS3 | R | weight: 10 | variants: CSS3
+Unit Testing | R | weight: 10 | variants: Unit Testing
+Documentation | R | weight: 10 | variants: Documentation
+Requirements | R | weight: 10 | variants: Requirements
+Authentication Tools | R | weight: 10 | variants: Authentication Tools
+Okta | R | weight: 10 | variants: Okta
+SDLC | R | weight: 10 | variants: SDLC
+Git | R | weight: 10 | variants: Git
+Jira | R | weight: 10 | variants: Jira
+Government app modernization | N | weight: 2 | variants: Government app modernization, app modernization
+DCF | N | weight: 2 | variants: DCF, Department of Children and Families
+Communication | N | weight: 2 | variants: Communication
+Omnissa Horizon Client | N | weight: 2 | variants: Omnissa Horizon Client, Omnissa, Horizon
+
+PREVIOUS_JOBLOCK_JSON:
+{
+  "header": {
+    "first_line_role": "Developer",
+    "middle_line_company_location": "Diamond Resorts | << TBD >>",
+    "last_line_dates": "6/2022 - Present"
+  },
+  "description": "As a Developer at Diamond Resorts, I design and maintain sites to manage Hilton managed properties using ASP.NET and C#. My work involves developing Web APIs and integrating with Oracle and SQL databases to enhance functionality and performance.",
+  "bullets": [
+    "Developed and maintained ASP.NET applications to manage Hilton properties, improving operational efficiency.",
+    "Created and implemented Web APIs for seamless integration with Oracle and SQL databases.",
+    "Utilized C# and .NET technologies to enhance application performance and user experience.",
+    "Collaborated with cross-functional teams to design user-friendly interfaces using Angular and Knockout.",
+    "Implemented web services to facilitate data exchange between applications."
+  ],
+  "skills_csv": "C#, ASP.NET, Web API, Oracle, SQL Server",
+  "change_log": {
+    "removed_bullets": [],
+    "rewritten_bullets": []
+  }
+}
+
+USER_REFINEMENT_INSTRUCTIONS:
+add .NET to skills chunk
+
+Return ONLY one JSON object in the SAME schema.
